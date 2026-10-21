@@ -7,6 +7,8 @@ from telegram.ext.filters import Filters, MessageFilter
 from telegram.ext.utils.types import UD
 from telegram import ChatAction, chat, message
 from telegram.update import Update
+import utils.transport
+import utils.session
 ENTRADA_DEL_PEDIDO = 0
 Poner_Canal = 1
 Canaldereplica = ""
